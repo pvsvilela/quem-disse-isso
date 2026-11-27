@@ -1,0 +1,7 @@
+services:
+  - type: web
+    name: quem-disse-isso
+    runtime: node
+    plan: free
+    startCommand: node server.js
+    healthCheckPath: /
